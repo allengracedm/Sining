@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sining</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"/>
+    <link href="https://fonts.googleapis.com/css?family=Almendra SC&family=Inter&display=swap" rel="stylesheet"/>
+    <style>
+      h1 {
+        font-family: "Almendra SC";
+        letter-spacing: 0.02em;
+        font-size: 7em;
+      }
+
+      .video-bg {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -2;
+      }
+
+      .overlay {
+        position: fixed;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.65) 0%,
+          rgba(0, 0, 0, 0.45) 40%,
+          rgba(0, 0, 0, 0.75) 100%
+        );
+        z-index: -1;
+      }
+    </style>
+  </head>
+
+  <body class="bg-dark text-white">
+    <video class="video-bg" autoplay muted loop playsinline>
+      <source src="assets/bg.mp4" type="video/mp4">
+    </video>
+    
+    <div class="overlay"></div>
+
+    <!-- Hero Section -->
+      <div class="container-fluid vh-100 d-flex align-items-center justify-content-center text-center">
+      <div class="col-11 col-md-8 col-lg-6">
+        <h1 class="fw-bold mb-4">Sining</h1>
+        <p class="lead text-light opacity-75 mb-5">
+          A living gallery where centuries of human creativity unfold
+        </p>
+        <a href="artworks.html" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill">
+          Enter the Gallery
+        </a>
+      </div>
+      </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+  </body>
+</html>
